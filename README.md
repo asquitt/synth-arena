@@ -2,12 +2,6 @@
 
 Regression tests for AI agents: repeated trials, graders, and cost and latency for every run.
 
-`TypeScript` `pnpm` `Turborepo` `Vitest` `Next.js`
-
-> One of four projects on running AI agents safely: [AgentHub](https://github.com/asquitt/agent-hub) · [AgentGuard](https://github.com/asquitt/agent-guard) · [AgentTrace](https://github.com/asquitt/agent-trace) · **SynthArena**
-
-## Overview
-
 An agent finishing a task once in a demo tells you very little. When you change a prompt, a model, or a tool, you want to know which tasks got better, which got worse, and what it cost.
 
 SynthArena runs an agent through a set of scenarios several times, scores each run with configurable graders, and compares the results against a baseline. It points out new failures that an improved average score would hide.
